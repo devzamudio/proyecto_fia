@@ -73,8 +73,8 @@ export const generateReversePlaySokoban = (rows: number, cols: number, numBoxes:
     
     for (let step = 0; step < REVERSE_STEPS; step++) {
       const dir = DIRS[Math.floor(Math.random() * DIRS.length)];
-      const newPr = player.row + dir.r;
-      const newPc = player.col + dir.c;
+      const newPr: number = player!.row + dir.r;
+      const newPc: number = player!.col + dir.c;
 
       if (
         newPr > 0 && newPr < rows - 1 && newPc > 0 && newPc < cols - 1 &&

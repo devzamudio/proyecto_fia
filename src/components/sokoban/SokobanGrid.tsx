@@ -5,7 +5,7 @@ import { SokobanCell } from './SokobanCell';
 export const SokobanGrid = () => {
   const { 
     staticGrid, rows, cols, playerPos: basePlayerPos, boxesPositions: baseBoxes, 
-    setCellContent, drawingTool, playbackState, history, currentStepIndex, metrics
+    setCellContent, drawingTool, playbackState, history, currentStepIndex
   } = useSokobanStore();
   
   const [isMouseDown, setIsMouseDown] = useState(false);
